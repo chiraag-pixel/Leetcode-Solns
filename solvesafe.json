@@ -36,6 +36,38 @@
    ],
    "title": "Missing Number"
   },
+  "rotate-array": {
+   "category": "Two Pointers",
+   "difficulty": "Medium",
+   "dir": "Two Pointers/Medium/0189-rotate-array",
+   "langs": {
+    "cpp": {
+     "langName": "C++",
+     "memory": "263.4 MB",
+     "memoryPct": 46,
+     "runtime": "0 ms",
+     "runtimePct": 100,
+     "solvedAt": 1787595243000
+    }
+   },
+   "lastAt": 1787595243000,
+   "note": "",
+   "number": "189",
+   "review": {
+    "due": 1798569000000,
+    "ease": 2.5,
+    "interval": 0,
+    "reps": 0
+   },
+   "revise": false,
+   "slug": "rotate-array",
+   "tags": [
+    "Array",
+    "Math",
+    "Two Pointers"
+   ],
+   "title": "Rotate Array"
+  },
   "two-sum": {
    "category": "Arrays & Hashing",
    "difficulty": "Easy",
@@ -67,41 +99,42 @@
    ],
    "title": "Two Sum"
   },
-  "rotate-array": {
-   "number": "189",
-   "title": "Rotate Array",
-   "slug": "rotate-array",
-   "difficulty": "Medium",
+  "palindrome-number": {
+   "number": "9",
+   "title": "Palindrome Number",
+   "slug": "palindrome-number",
+   "difficulty": "Easy",
    "tags": [
-    "Array",
-    "Math",
-    "Two Pointers"
+    "Math"
    ],
-   "category": "Two Pointers",
+   "category": "Math & Geometry",
    "note": "",
    "revise": false,
    "langs": {
     "cpp": {
      "langName": "C++",
-     "runtime": "0 ms",
-     "runtimePct": 100,
-     "memory": "263.4 MB",
-     "memoryPct": 46,
-     "solvedAt": 1787595243000
+     "runtime": "7 ms",
+     "runtimePct": 60.6,
+     "memory": "8.7 MB",
+     "memoryPct": 34.1,
+     "solvedAt": 1798567413000,
+     "time": "",
+     "space": ""
     }
    },
-   "lastAt": 1787595243000,
+   "lastAt": 1798567413000,
+   "grades": {},
    "review": {
     "ease": 2.5,
     "interval": 0,
     "reps": 0,
     "due": 1798569000000
    },
-   "dir": "Two Pointers/Medium/0189-rotate-array"
+   "dir": "Math & Geometry/Easy/0009-palindrome-number"
   }
  },
  "days": {
-  "2026-12-29": 1,
-  "2026-08-24": 1
+  "2026-08-24": 1,
+  "2026-12-29": 1
  }
 }

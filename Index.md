@@ -1,6 +1,6 @@
 # Solved problems
 
-**Total:** 3
+**Total:** 4
 
 ## Arrays & Hashing
 
@@ -13,6 +13,12 @@
 | Problem | Difficulty | Languages |
 | --- | --- | --- |
 | [268. Missing Number](./Binary%20Search/Easy/0268-missing-number/) | Easy | C++ |
+
+## Math & Geometry
+
+| Problem | Difficulty | Languages |
+| --- | --- | --- |
+| [9. Palindrome Number](./Math%20%26%20Geometry/Easy/0009-palindrome-number/) | Easy | C++ |
 
 ## Two Pointers
 
