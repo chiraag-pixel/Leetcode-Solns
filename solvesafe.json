@@ -2,35 +2,70 @@
  "version": 1,
  "solved": {
   "two-sum": {
-   "number": "1",
-   "title": "Two Sum",
-   "slug": "two-sum",
-   "difficulty": "Easy",
-   "tags": [
-    "Array",
-    "Hash Table"
-   ],
    "category": "Arrays & Hashing",
-   "note": "",
-   "revise": false,
+   "difficulty": "Easy",
+   "dir": "Arrays & Hashing/Easy/0001-two-sum",
    "langs": {
     "cpp": {
      "langName": "C++",
-     "runtime": "42 ms",
-     "runtimePct": 28.1,
      "memory": "14.2 MB",
      "memoryPct": 65.8,
+     "runtime": "42 ms",
+     "runtimePct": 28.1,
      "solvedAt": 1798566126000
     }
    },
    "lastAt": 1798566126000,
+   "note": "",
+   "number": "1",
    "review": {
     "due": 1798569000000,
     "ease": 2.5,
     "interval": 0,
     "reps": 0
    },
-   "dir": "Arrays & Hashing/Easy/0001-two-sum"
+   "revise": false,
+   "slug": "two-sum",
+   "tags": [
+    "Array",
+    "Hash Table"
+   ],
+   "title": "Two Sum"
+  },
+  "missing-number": {
+   "number": "268",
+   "title": "Missing Number",
+   "slug": "missing-number",
+   "difficulty": "Easy",
+   "tags": [
+    "Array",
+    "Hash Table",
+    "Math",
+    "Binary Search",
+    "Bit Manipulation",
+    "Sorting"
+   ],
+   "category": "Binary Search",
+   "note": "",
+   "revise": true,
+   "langs": {
+    "cpp": {
+     "langName": "C++",
+     "runtime": "0 ms",
+     "runtimePct": 100,
+     "memory": "22.1 MB",
+     "memoryPct": 8.9,
+     "solvedAt": 1798566189000
+    }
+   },
+   "lastAt": 1798566189000,
+   "review": {
+    "ease": 2.5,
+    "interval": 0,
+    "reps": 0,
+    "due": 1798569000000
+   },
+   "dir": "Binary Search/Easy/0268-missing-number"
   }
  },
  "days": {
