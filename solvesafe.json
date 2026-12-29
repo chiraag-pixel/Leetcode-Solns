@@ -1,6 +1,41 @@
 {
  "version": 1,
  "solved": {
+  "missing-number": {
+   "category": "Binary Search",
+   "difficulty": "Easy",
+   "dir": "Binary Search/Easy/0268-missing-number",
+   "langs": {
+    "cpp": {
+     "langName": "C++",
+     "memory": "22.1 MB",
+     "memoryPct": 8.9,
+     "runtime": "0 ms",
+     "runtimePct": 100,
+     "solvedAt": 1798566189000
+    }
+   },
+   "lastAt": 1798566189000,
+   "note": "",
+   "number": "268",
+   "review": {
+    "due": 1798569000000,
+    "ease": 2.5,
+    "interval": 0,
+    "reps": 0
+   },
+   "revise": true,
+   "slug": "missing-number",
+   "tags": [
+    "Array",
+    "Hash Table",
+    "Math",
+    "Binary Search",
+    "Bit Manipulation",
+    "Sorting"
+   ],
+   "title": "Missing Number"
+  },
   "two-sum": {
    "category": "Arrays & Hashing",
    "difficulty": "Easy",
@@ -32,43 +67,41 @@
    ],
    "title": "Two Sum"
   },
-  "missing-number": {
-   "number": "268",
-   "title": "Missing Number",
-   "slug": "missing-number",
-   "difficulty": "Easy",
+  "rotate-array": {
+   "number": "189",
+   "title": "Rotate Array",
+   "slug": "rotate-array",
+   "difficulty": "Medium",
    "tags": [
     "Array",
-    "Hash Table",
     "Math",
-    "Binary Search",
-    "Bit Manipulation",
-    "Sorting"
+    "Two Pointers"
    ],
-   "category": "Binary Search",
+   "category": "Two Pointers",
    "note": "",
-   "revise": true,
+   "revise": false,
    "langs": {
     "cpp": {
      "langName": "C++",
      "runtime": "0 ms",
      "runtimePct": 100,
-     "memory": "22.1 MB",
-     "memoryPct": 8.9,
-     "solvedAt": 1798566189000
+     "memory": "263.4 MB",
+     "memoryPct": 46,
+     "solvedAt": 1787595243000
     }
    },
-   "lastAt": 1798566189000,
+   "lastAt": 1787595243000,
    "review": {
     "ease": 2.5,
     "interval": 0,
     "reps": 0,
     "due": 1798569000000
    },
-   "dir": "Binary Search/Easy/0268-missing-number"
+   "dir": "Two Pointers/Medium/0189-rotate-array"
   }
  },
  "days": {
-  "2026-12-29": 1
+  "2026-12-29": 1,
+  "2026-08-24": 1
  }
 }
