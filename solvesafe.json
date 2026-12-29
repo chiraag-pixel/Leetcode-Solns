@@ -36,6 +36,39 @@
    ],
    "title": "Missing Number"
   },
+  "palindrome-number": {
+   "category": "Math & Geometry",
+   "difficulty": "Easy",
+   "dir": "Math & Geometry/Easy/0009-palindrome-number",
+   "grades": {},
+   "langs": {
+    "cpp": {
+     "langName": "C++",
+     "memory": "8.7 MB",
+     "memoryPct": 34.1,
+     "runtime": "7 ms",
+     "runtimePct": 60.6,
+     "solvedAt": 1798567413000,
+     "space": "",
+     "time": ""
+    }
+   },
+   "lastAt": 1798567413000,
+   "note": "",
+   "number": "9",
+   "review": {
+    "due": 1798569000000,
+    "ease": 2.5,
+    "interval": 0,
+    "reps": 0
+   },
+   "revise": false,
+   "slug": "palindrome-number",
+   "tags": [
+    "Math"
+   ],
+   "title": "Palindrome Number"
+  },
   "rotate-array": {
    "category": "Two Pointers",
    "difficulty": "Medium",
@@ -98,39 +131,6 @@
     "Hash Table"
    ],
    "title": "Two Sum"
-  },
-  "palindrome-number": {
-   "number": "9",
-   "title": "Palindrome Number",
-   "slug": "palindrome-number",
-   "difficulty": "Easy",
-   "tags": [
-    "Math"
-   ],
-   "category": "Math & Geometry",
-   "note": "",
-   "revise": false,
-   "langs": {
-    "cpp": {
-     "langName": "C++",
-     "runtime": "7 ms",
-     "runtimePct": 60.6,
-     "memory": "8.7 MB",
-     "memoryPct": 34.1,
-     "solvedAt": 1798567413000,
-     "time": "",
-     "space": ""
-    }
-   },
-   "lastAt": 1798567413000,
-   "grades": {},
-   "review": {
-    "ease": 2.5,
-    "interval": 0,
-    "reps": 0,
-    "due": 1798569000000
-   },
-   "dir": "Math & Geometry/Easy/0009-palindrome-number"
   }
  },
  "days": {
