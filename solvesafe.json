@@ -24,7 +24,7 @@
     "interval": 0,
     "reps": 0
    },
-   "revise": true,
+   "revise": false,
    "slug": "missing-number",
    "tags": [
     "Array",
