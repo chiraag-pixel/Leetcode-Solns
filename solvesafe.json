@@ -1,0 +1,39 @@
+{
+ "version": 1,
+ "solved": {
+  "two-sum": {
+   "number": "1",
+   "title": "Two Sum",
+   "slug": "two-sum",
+   "difficulty": "Easy",
+   "tags": [
+    "Array",
+    "Hash Table"
+   ],
+   "category": "Arrays & Hashing",
+   "note": "",
+   "revise": false,
+   "langs": {
+    "cpp": {
+     "langName": "C++",
+     "runtime": "42 ms",
+     "runtimePct": 28.1,
+     "memory": "14.2 MB",
+     "memoryPct": 65.8,
+     "solvedAt": 1798566126000
+    }
+   },
+   "lastAt": 1798566126000,
+   "review": {
+    "due": 1798569000000,
+    "ease": 2.5,
+    "interval": 0,
+    "reps": 0
+   },
+   "dir": "Arrays & Hashing/Easy/0001-two-sum"
+  }
+ },
+ "days": {
+  "2026-12-29": 1
+ }
+}
